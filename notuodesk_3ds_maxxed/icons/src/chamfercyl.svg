@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>chamfercyl</title>
+<desc>Cylinder with sloping bevel bands</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M3 4 2 6 V11 L4 14 H12 L14 11 V6 L13 4" fill="#656b6e" stroke="#d2d4d5" stroke-width="1"/><ellipse cx="8" cy="4" rx="5" ry="2" fill="#a4a9ac" stroke="#d2d4d5" stroke-width="1"/><path d="M2 6 Q8 10 14 6 M4 12 Q8 14 12 12" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

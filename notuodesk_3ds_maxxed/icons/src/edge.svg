@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>edge</title>
+<desc>Open triangular edge outline</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M2 10 13 2 11 14 Z" fill="none" stroke="#50b9bf" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>chamferbox</title>
+<desc>Box with visibly bevelled corners</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<polygon points="5,2 11,2 14,5 14,11 10,14 4,13 2,10 2,5" fill="#656b6e" stroke="#d2d4d5" stroke-width="1"/><path d="M5 2 4 5 10 7 14 5 M4 5 4 11 10 14 M10 7 V12 M4 11 10 12 14 9" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

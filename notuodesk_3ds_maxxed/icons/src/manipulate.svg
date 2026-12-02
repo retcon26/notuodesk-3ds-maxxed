@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<!-- Original drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<title>manipulate</title>
+<g stroke-linecap="butt" stroke-linejoin="miter"><path d="M8 5 V13 M3 8 H13" fill="none" stroke="#d2d4d5" stroke-width="0.8" /><rect x="6.5" y="1" width="3" height="3" fill="#50b9bf" stroke="none" /><rect x="1" y="6.5" width="3" height="3" fill="#d2d4d5" stroke="none" /><rect x="12" y="6.5" width="3" height="3" fill="#d2d4d5" stroke="none" /><rect x="6.5" y="12" width="3" height="3" fill="#d2d4d5" stroke="none" /></g>
+</svg>

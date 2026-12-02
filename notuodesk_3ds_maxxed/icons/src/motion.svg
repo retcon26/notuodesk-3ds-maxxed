@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>motion</title>
+<desc>Disc with two cyan motion arcs</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M5 3 C0 3 0 13 5 13 M7 3 C2 3 2 13 7 13" fill="none" stroke="#50b9bf" stroke-width="1"/><circle cx="10" cy="8" r="5" fill="#d2d4d5" stroke="none" stroke-width="1"/>
+</g>
+</svg>

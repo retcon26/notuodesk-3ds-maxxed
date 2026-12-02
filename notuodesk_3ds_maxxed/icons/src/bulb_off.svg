@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>bulb_off</title>
+<desc>Dim eye for disabled modifier</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M1 8 Q8 1 15 8 Q8 15 1 8 Z" fill="#656b6e" stroke="none" stroke-width="0"/>
+</g>
+</svg>

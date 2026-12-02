@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>helix</title>
+<desc>Open coiled spline</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M3 13 C16 13 16 7 4 8 C-4 8 3 2 13 3 M3 10 C16 10 16 4 4 5" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

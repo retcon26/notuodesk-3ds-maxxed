@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>hedra</title>
+<desc>Faceted multi-faced hedron</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<polygon points="8,1 14,5 12,13 4,13 1,6" fill="#656b6e" stroke="#d2d4d5" stroke-width="1"/><path d="M8 1 5 6 14 5 8 10 4 13 M5 6 1 6 M5 6 8 10 12 13" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

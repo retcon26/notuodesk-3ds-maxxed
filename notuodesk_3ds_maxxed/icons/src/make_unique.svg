@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>make_unique</title>
+<desc>Single stem forked into two copies, one cyan</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M8 14 V9 L3 4 M8 9 13 4" fill="none" stroke="#d2d4d5" stroke-width="2"/><rect x="1" y="1" width="4" height="4" rx="0" fill="#d2d4d5" stroke="none" stroke-width="1"/><rect x="11" y="1" width="4" height="4" rx="0" fill="#50b9bf" stroke="none" stroke-width="1"/>
+</g>
+</svg>

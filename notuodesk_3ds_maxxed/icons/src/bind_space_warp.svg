@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<!-- Original drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<title>bind_space_warp</title>
+<g stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.2 12 C2.5 8 4 8 5.2 11 S8 14 9 10 S12 6 14.5 8" fill="none" stroke="#efb83d" stroke-width="1" /><path d="M6.5 3.8 8.6 1.7 C10.5 -.2 13.3 2.6 11.4 4.5 L9.3 6.6 M5.7 5.4 3.6 7.5 C1.7 9.4 4.5 12.2 6.4 10.3 L8.5 8.2" fill="none" stroke="#d2d4d5" stroke-width="1.1" /><path d="M5.4 8.4 9.6 4.2" fill="none" stroke="#d2d4d5" stroke-width="1.1" /></g>
+</svg>

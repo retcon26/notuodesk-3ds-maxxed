@@ -16,11 +16,20 @@ def K(idname, key, value="PRESS", ctrl=False, shift=False, alt=False, **props):
 # Active in every viewport mode (registered in 3D View + each mode keymap, because
 # Blender's mode keymaps (Object Mode, Mesh, ...) are checked before "3D View").
 VIEWPORT = [
+    # No 3D cursor in Max: swallow Blender's Shift+right-click place and drag
+    # Snap override owns PRESS. Keep CLICK_DRAG blocked to protect the cursor.
+    # Do not keep both PRESS bindings. Keep CLICK_DRAG to block cursor fallback.
+    K("max.snap_quad", "RIGHTMOUSE", shift=True),
+    K("max.block_cursor", "RIGHTMOUSE", "CLICK_DRAG", shift=True),
     # Main toolbar tools
     K("wm.tool_set_by_id", "Q", name="builtin.select_box"),
-    K("wm.tool_set_by_id", "W", name="builtin.move"),
-    K("wm.tool_set_by_id", "E", name="builtin.rotate"),
-    K("wm.tool_set_by_id", "R", name="builtin.scale"),
+    K("max.select_transform", "W", kind="MOVE"),
+    K("max.select_transform", "E", kind="ROTATE"),
+    K("max.select_transform", "R", kind="SCALE"),
+    K("max.cut", "C", alt=True),
+    K("max.swift_loop", "ONE", alt=True),
+    K("max.shift_drag_clone", "LEFT_SHIFT", shift=True),
+    K("max.shift_drag_clone", "RIGHT_SHIFT", shift=True),
     # Selection
     K("max.select_all", "A", ctrl=True, action="SELECT"),
     K("max.select_all", "D", ctrl=True, action="DESELECT"),
@@ -36,6 +45,7 @@ VIEWPORT = [
     K("max.subobject", "FOUR", level=4),
     K("max.subobject", "FIVE", level=5),
     K("max.subobject", "SIX", level=0),
+    K("max.subobject", "B", ctrl=True, level=0),
     # Views
     K("max.set_view", "T", view="TOP"),
     K("max.set_view", "B", view="BOTTOM"),
@@ -50,7 +60,10 @@ VIEWPORT = [
     K("view3d.zoom_border", "W", ctrl=True),
     K("max.toggle_quad", "W", alt=True),
     K("view3d.localview", "Q", alt=True),
+    K("max.viewcube_action", "V", ctrl=True, alt=True, action="TOGGLE"),
+    K("max.viewcube_action", "H", ctrl=True, alt=True, action="HOME"),
     # Display toggles
+    K("max.selection_brackets", "J"),
     K("max.toggle", "F3", what="WIREFRAME"),
     K("max.toggle", "F4", what="EDGED_FACES"),
     K("max.toggle", "X", alt=True, what="SEE_THROUGH"),
@@ -59,17 +72,29 @@ VIEWPORT = [
     K("max.toggle", "SEVEN", what="STATS"),
     K("max.toggle", "S", what="SNAP"),
     K("max.toggle", "A", what="ANGLE_SNAP"),
+    K("max.toggle", "P", ctrl=True, shift=True, what="PERCENT_SNAP"),
+    K("max.snap_cycle", "S", alt=True),
+    K("max.snap_toggle", "F3", alt=True, kind="AXIS_CONSTRAINTS"),
     K("max.toggle", "N", what="AUTOKEY"),
     K("max.expert_mode", "X", ctrl=True),
     K("max.adaptive_degradation", "O"),
     K("max.transform_typein", "F12"),
+    K("max.rotate_constraint", "F5", axis="X"),
+    K("max.rotate_constraint", "F6", axis="Y"),
+    K("max.rotate_constraint", "F7", axis="Z"),
+    K("max.rotate_constraint", "F8", axis="CYCLE"),
+    K("max.rotate_size", "EQUAL", grow=True),
+    K("max.rotate_size", "EQUAL", shift=True, grow=True),
+    K("max.rotate_size", "MINUS", grow=False),
+    K("max.rotate_size", "NUMPAD_PLUS", grow=True),
+    K("max.rotate_size", "NUMPAD_MINUS", grow=False),
     # Editors
     K("max.open_editor", "M", editor="MATERIAL"),
     K("max.open_editor", "EIGHT", editor="ENVIRONMENT"),
     # Clickable viewport labels ([+] [Perspective] [Standard] [Default Shading])
     K("max.viewport_label", "LEFTMOUSE", "CLICK"),
     # Quad menus
-    K("wm.call_menu", "RIGHTMOUSE", name="MAX_MT_quad"),
+    K("max.viewcube_context", "RIGHTMOUSE"),
     K("wm.call_menu", "RIGHTMOUSE", ctrl=True, name="MAX_MT_quad_modeling"),
 ]
 
@@ -81,6 +106,7 @@ NAVIGATION = [
 ]
 
 OBJECT_MODE = [
+    K("max.primitive_edit_guard", "TAB"),
     K("max.clone", "V", ctrl=True),
     K("max.camera_from_view", "C", ctrl=True),
     K("max.set_key", "K"),
@@ -93,7 +119,7 @@ MESH = [
     K("view3d.edit_mesh_extrude_move_normal", "E", shift=True),
     K("max.edit_poly", "E", ctrl=True, shift=True, op="CONNECT"),
     K("max.edit_poly", "C", ctrl=True, shift=True, op="CHAMFER"),
-    K("mesh.knife_tool", "C", alt=True),
+    K("max.edit_poly", "W", ctrl=True, shift=True, op="TARGET_WELD"),
     K("max.edit_poly", "BACK_SPACE", op="REMOVE"),
     K("max.edit_poly", "BACK_SPACE", ctrl=True, op="REMOVE_WITH_VERTS"),
     K("max.edit_poly", "L", alt=True, op="LOOP"),
@@ -135,9 +161,13 @@ def register_keymaps():
     kc = wm.keyconfigs.addon if wm else None
     if kc is None:  # background mode
         return
+    from . import hsx_import
+    imported = hsx_import.load_entries()
     for name, space, region, items in _groups():
         km = kc.keymaps.new(name=name, space_type=space, region_type=region)
         for idname, key, value, ctrl, shift, alt, props in items:
+            if hsx_import.skip_default(name, (idname, key, value, ctrl, shift, alt, props), imported):
+                continue
             kmi = km.keymap_items.new(idname, key, value, ctrl=ctrl, shift=shift, alt=alt)
             for k, v in props.items():
                 try:
@@ -145,6 +175,7 @@ def register_keymaps():
                 except Exception as exc:
                     print(f"[3ds Maxxed] keymap {idname}.{k}: {exc}")
             _registered.append((km, kmi))
+    hsx_import.register_keymaps(kc, _registered, imported)
 
 
 def unregister_keymaps():

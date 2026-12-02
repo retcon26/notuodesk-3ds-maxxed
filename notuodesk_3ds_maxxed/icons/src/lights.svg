@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>lights</title>
+<desc>Filled light bulb and two base bars</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M5 10 C1 5 4 1.5 8 1.5 C12 1.5 15 5 11 10 L10 12 H6 Z" fill="#d2d4d5" stroke="none" stroke-width="0"/><path d="M6 13.5 H10 M7 15 H9" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

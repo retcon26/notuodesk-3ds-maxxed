@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>caddy_apply</title>
+<desc>Cyan outlined plus on grey Apply and Continue disc</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<circle cx="8" cy="8" r="6" fill="#a5a5a5" stroke="#343434" stroke-width="0.6"/><path d="M2.5 8 A5.5 5.5 0 0 1 13.5 8" fill="none" stroke="#c2c2c2" stroke-width="0.4"/><g transform="translate(8 8) scale(.72) translate(-8 -8)"><polygon points="7,4 9,4 9,7 12,7 12,9 9,9 9,12 7,12 7,9 4,9 4,7 7,7" fill="#57989b" stroke="#344549" stroke-width="0.6"/></g>
+</g>
+</svg>

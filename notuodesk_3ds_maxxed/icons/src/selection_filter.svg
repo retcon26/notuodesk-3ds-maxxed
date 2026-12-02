@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>selection_filter</title>
+<desc>Filter list, All is text in Max</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<polygon points="2,3 14,3 9,9 9,13 7,14 7,9" fill="#d2d4d5" stroke="none" stroke-width="1"/>
+</g>
+</svg>

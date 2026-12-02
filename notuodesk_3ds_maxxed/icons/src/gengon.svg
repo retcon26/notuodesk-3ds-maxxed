@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>gengon</title>
+<desc>Rounded polygonal prism</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<polygon points="5,2 11,2 14,5 14,11 11,14 5,14 2,11 2,5" fill="#656b6e" stroke="#d2d4d5" stroke-width="1"/><path d="M5 2 5 9 11 9 14 5 M2 5 5 9 2 11 M5 9 5 14 M11 9 11 14" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

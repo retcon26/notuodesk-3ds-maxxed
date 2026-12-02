@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>mtl_pick</title>
+<desc>Material eyedropper with diagonal stem</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M3 12 11 4" fill="none" stroke="#d2d4d5" stroke-width="2"/><path d="M9 3 12 6 M2 13 4 14" fill="none" stroke="#d2d4d5" stroke-width="1"/><polygon points="10,2 12,1 15,4 14,6" fill="#d2d4d5" stroke="none" stroke-width="1"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>layer_explorer</title>
+<desc>Three stacked layers inside a window</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<rect x="1.5" y="2.5" width="13" height="11" rx="0" fill="#353a3d" stroke="#d2d4d5" stroke-width="1"/><path d="M1.5 5.5 H14.5" fill="none" stroke="#d2d4d5" stroke-width="1"/><polygon points="3,6 8,8 13,6 13,8 8,10 3,8" fill="#d2d4d5" stroke="none" stroke-width="1"/><polygon points="3,9 8,11 13,9 13,11 8,13 3,11" fill="#d2d4d5" stroke="none" stroke-width="1"/>
+</g>
+</svg>

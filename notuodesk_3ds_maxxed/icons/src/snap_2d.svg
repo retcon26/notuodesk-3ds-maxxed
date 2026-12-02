@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<!-- Original drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<title>snap_2d</title>
+<g stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.3 3.5 Q2 1 4.7 1 Q8.2 1 8.2 4 Q8.2 5.5 5.7 7.5 L1.5 12.8 H8.2" fill="none" stroke="#d2d4d5" stroke-width="1.2" /><path d="M9.2 5.8 11.5 3.5 Q13.2 1.8 14.5 3.2 Q16 4.6 14.4 6.2 L12.2 8.5" fill="none" stroke="#efb83d" stroke-width="1.4" /><path d="M9.2 5.8 10.3 4.7 M12.2 8.5 13.3 7.4" fill="none" stroke="#d2d4d5" stroke-width="1.4" /></g>
+</svg>

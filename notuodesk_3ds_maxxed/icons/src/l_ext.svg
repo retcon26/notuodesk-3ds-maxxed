@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>l_ext</title>
+<desc>Extruded L-section</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<polygon points="2,3 6,2 6,9 13,9 14,12 10,14 2,11" fill="#656b6e" stroke="#d2d4d5" stroke-width="1"/><path d="M2 3 5 5 V11 L14 12 M5 11 2 11 M5 5 6 2" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>

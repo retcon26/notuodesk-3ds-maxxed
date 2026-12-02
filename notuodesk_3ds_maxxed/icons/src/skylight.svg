@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original NotuoDesk drawing. SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+<title>skylight</title>
+<desc>Hemispherical sky dome</desc>
+<g stroke-linecap="square" stroke-linejoin="miter">
+<path d="M2 12 A6 6 0 0 1 14 12 Z M8 1 V3 M2 3 4 5 M14 3 12 5" fill="none" stroke="#d2d4d5" stroke-width="1"/>
+</g>
+</svg>
